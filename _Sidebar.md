@@ -4,7 +4,7 @@
 
 ### [Saving images](https://github.com/vignetteapp/SeeShark/wiki/Saving-images)
 
-### [Converting frames between pixel formats]()
+### [Converting frames between pixel formats](https://github.com/vignetteapp/SeeShark/wiki/Converting-frames-between-pixel-formats)
 
 ### [Handling device notifications](https://github.com/vignetteapp/SeeShark/wiki/Handling-device-notifications)
 
