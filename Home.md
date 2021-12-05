@@ -20,4 +20,4 @@ SeeShark is currently released on NuGet as ![NuGet](https://img.shields.io/nuget
 - [Getting Started](https://github.com/vignetteapp/SeeShark/wiki/Getting-Started) will show you how to get started with step-by-step instructions.
 - [Handling device notifications](https://github.com/vignetteapp/SeeShark/wiki/Handling-device-notifications) will show you how to listen to device connection/removal notifications.
 - [Saving images](https://github.com/vignetteapp/SeeShark/wiki/Saving-images) will show you how to save the frames to a file, using [ImageSharp](https://github.com/SixLabors/ImageSharp), a modern .NET 2D Graphics library.
-- The [FAQ]() contains solutions to common issues you might run into when using this library.
+- The [FAQ](https://github.com/vignetteapp/SeeShark/wiki/Frequently-Asked-Questions-(FAQ)) contains solutions to common issues you might run into when using this library.
