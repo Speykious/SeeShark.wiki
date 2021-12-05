@@ -4,7 +4,7 @@ Now you want to save them to a png or jpg file. How do you do that?
 
 SeeShark is just a camera library and thus does not handle saving images. You can use [`ImageSharp`](https://github.com/SixLabors/ImageSharp) for this.
 
-Ensure that the camera frames are in a pixel format that is readable by ImageSharp, as SeeShark supports a wide variety of pixel formats that ImageSharp does not. This depends from camera to camera, so i'd reccommend [Converting frames between pixel formats]() anyway.
+Ensure that the camera frames are in a pixel format that is readable by ImageSharp, as SeeShark supports a wide variety of pixel formats that ImageSharp does not. This depends from camera to camera, so i'd reccommend [Converting frames between pixel formats](https://github.com/vignetteapp/SeeShark/wiki/Converting-frames-between-pixel-formats) anyway.
 
 Here I'll use the RGBA pixel format, compatible with both SeeShark and ImageSharp.
 
