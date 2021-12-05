@@ -10,7 +10,7 @@ SeeShark is currently released on NuGet as ![NuGet](https://img.shields.io/nuget
 - Managing camera devices.
 - Notifies the application if devices get connected/disconnected.
 - Event-driven code flow.
-- Supports over 190 different pixel formats.
+- Supports 199 different pixel formats.
 - Conversion of a frame from a pixel format to another.
 - Scaling frames.
 - Access to raw pixel data.
