@@ -13,7 +13,7 @@ After installing ImageSharp using [their docs](https://docs.sixlabors.com/articl
 ```cs
 var frame = e.Frame; // Assume this is in RGBA for this example
 
-using (Image<Rgba32> image = Image.LoadPixelData<Rgba32>(frame, frame.Width, frame.Height))
+using (Image<Rgba32> image = Image.LoadPixelData<Rgba32>(frame.RawData, frame.Width, frame.Height))
 {
     image.SaveAsJpeg("image.jpg");
 }
