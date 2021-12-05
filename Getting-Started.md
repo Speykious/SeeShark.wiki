@@ -45,4 +45,4 @@ After you start listening to the event, you can start the capture with
 camera.StartCapture();
 ```
 
-After you got the frames, you might want to actually use them. For that, you can look into [Saving images]().
+After you got the frames, you might want to actually use them. For that, you can look into [Saving images](https://github.com/vignetteapp/SeeShark/wiki/Saving-images).
