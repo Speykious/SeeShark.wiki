@@ -1,12 +1,19 @@
+> ⚠️ This wiki is currently a Work In Progress.
+
 SeeShark is currently released on NuGet as ![NuGet](https://img.shields.io/nuget/v/SeeShark).
 
 ## Features
 
-- Cross platform (Tested on Windows, MacOS and Linux, might work on more platforms).
+- Zero-copy.
+- Memory-safe.
+- Cross platform (Tested on Windows and Linux, might work on more platforms like MacOS).
+- Managing camera devices.
 - Notifies the application if devices get connected/disconnected.
-- Event driven code flow.
-- Supports over 190 different pixel formats to choose from.
-- Supports hardware accelerated encoding/decoding.
+- Event-driven code flow.
+- Supports over 190 different pixel formats.
+- Conversion of a frame from a pixel format to another.
+- Scaling frames.
+- Access to raw pixel data.
 
 ## Overview
 
