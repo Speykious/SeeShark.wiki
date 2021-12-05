@@ -1,0 +1,2 @@
+#### CameraManager throws an exception every time i call its constructor
+Ensure that FFmpeg is installed on the system, and call `FFmpegManager.SetupFFmpeg(string path)` if it isn't installed in the current directory.
