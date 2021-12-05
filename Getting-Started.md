@@ -29,7 +29,7 @@ After you have chosen your device, you can instantiate it using
 Camera camera = manager.GetCamera(/* int or CameraInfo object */);
 ```
 
-**Note: both `CameraManager` and `Camera` implement [`IDisposable`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable), so remember to dispose them after use by calling [`Dispose()`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable.dispose).**
+> **Note:** both `CameraManager` and `Camera` implement [`IDisposable`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable), so remember to dispose them after use by calling [`Dispose()`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable.dispose), or declare them with the `using var` syntax.
 
 Then, you can listen to the `OnFrame` event that will be called whenever a frame is available, creating the `OnFrameEventHandler()` method.
 ```cs
