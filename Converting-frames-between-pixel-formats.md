@@ -10,8 +10,6 @@ The `FrameConverter` class has multiple constructors, but the easiest way to con
 FrameConverter converter = new FrameConverter(frame, PixelFormat.Rgba); // Convert to a new pixel format without changing the image.
 // Do NOT create a new FrameConverter for every frame
 Frame converted = converter.Convert(frame);
-
-frame.Dispose(); // Always remember to dispose frames after use
 ```
 It will convert the frame to the new pixel format, even if it is already correct, meaning you do have to dispose the source frame.
 
@@ -24,7 +22,6 @@ FrameConverter converter = new FrameConverter(frame, 1920, 1080, PixelFormat.Rgb
 // Do NOT create a new FrameConverter for every frame
 Frame converted = converter.Convert(frame);
 
-frame.Dispose(); // Always remember to dispose frames after use
 ```
 
 As always, remember to dispose the `FrameConverter` when not needed anymore by calling [`Dispose()`](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable.dispose)
