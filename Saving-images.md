@@ -17,6 +17,4 @@ using (Image<Rgba32> image = Image.LoadPixelData<Rgba32>(frame.RawData, frame.Wi
 {
     image.SaveAsJpeg("image.jpg");
 }
-
-frame.Dispose(); // Always remember to dispose the frames after use.
 ```
