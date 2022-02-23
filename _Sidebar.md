@@ -2,6 +2,8 @@
 
 ### [Getting Started](Getting-Started)
 
+### [Debug FFmpeg Loading](Debug-FFmpeg-Loading)
+
 ### [Saving images](Saving-images)
 
 ### [Converting frames between pixel formats](Converting-frames-between-pixel-formats)

@@ -9,7 +9,9 @@ or on the .NET CLI:
 dotnet add package SeeShark
 ```
 
-You'll also need the [ffmpeg 5](https://ffmpeg.org/download.html) binaries on your system.
+You'll also need the [ffmpeg 5](https://github.com/BtbN/FFmpeg-Builds/releases) native shared libraries on your system.
+
+If you are having trouble loading FFmpeg libraries, [see how you can debug it](https://github.com/vignetteapp/SeeShark/wiki/Debug-FFmpeg-Loading).
 
 ***
 
