@@ -2,19 +2,6 @@ SeeShark is a simple camera library. (From version 3.0.0 it can now also do [dis
 
 It is currently released on NuGet as ![NuGet](https://img.shields.io/nuget/v/SeeShark).
 
-## Features
-
-- Zero-copy.
-- Memory-safe.
-- Cross platform (Tested on Windows and Linux, might work on more platforms like MacOS).
-- Managing camera devices.
-- Notifies the application if devices get connected/disconnected.
-- Event-driven code flow.
-- Supports 199 different pixel formats.
-- Conversion of a frame from a pixel format to another.
-- Scaling frames.
-- Access to raw pixel data.
-
 ## Overview
 
 - [Getting Started](https://github.com/vignetteapp/SeeShark/wiki/Getting-Started) will show you how to get started with step-by-step instructions.
