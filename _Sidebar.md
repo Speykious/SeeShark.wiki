@@ -1,11 +1,13 @@
-### [Home](https://github.com/vignetteapp/SeeShark/wiki)
+### [Home](Home)
 
-### [Getting Started](https://github.com/vignetteapp/SeeShark/wiki/Getting-Started)
+### [Getting Started](Getting-Started)
 
-### [Saving images](https://github.com/vignetteapp/SeeShark/wiki/Saving-images)
+### [Saving images](Saving-images)
 
-### [Converting frames between pixel formats](https://github.com/vignetteapp/SeeShark/wiki/Converting-frames-between-pixel-formats)
+### [Converting frames between pixel formats](Converting-frames-between-pixel-formats)
 
-### [Handling device notifications](https://github.com/vignetteapp/SeeShark/wiki/Handling-device-notifications)
+### [Handling device notifications](Handling-device-notifications)
 
-### [Frequently Asked Questions (FAQ)](https://github.com/vignetteapp/SeeShark/wiki/Frequently-Asked-Questions-(FAQ))
+### [Display capture](Display-capture)
+
+### [Frequently Asked Questions (FAQ)](Frequently-Asked-Questions-(FAQ))
