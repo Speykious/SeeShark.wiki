@@ -24,6 +24,6 @@ There are two ways to perform sync operations:
 
 - The automatic way, updating every second, only requires you to call `StartWatching()` once (and `StopWatching()` to stop updating).
 
-- The manual way, requires you to call the blocking method `SyncCameraDevices()` every time.
+- The manual way, requires you to call the blocking method `SyncDevices()` every time.
 
-> **Note:** `SyncCameraDevices()` is immediately called once upon creating a new `CameraManager`, so you don't need to call it again if you only want to get camera devices once.
+> **Note:** `SyncDevices()` is immediately called once upon creating a new `CameraManager`, so you don't need to call it again if you only want to get camera devices once.
