@@ -2,7 +2,7 @@
 
 SeeShark is a simple camera library. (From version 3.0.0 it can now also do [display capture](Display-capture)!)
 
-SeeShark is currently released on NuGet as ![NuGet](https://img.shields.io/nuget/v/SeeShark).
+It is currently released on NuGet as ![NuGet](https://img.shields.io/nuget/v/SeeShark).
 
 ## Features
 
